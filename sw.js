@@ -3,7 +3,7 @@
    - The page: network first (so updates show), cached copy when offline.
    - The class videos (videos/*.mp4): saved on install, served from the cache,
      with Range support (iPhone/iPad Safari asks for videos in byte ranges). */
-const VERSION = "5e9dd91f72cf";
+const VERSION = "66d06f9431a8";
 const FILES = ["./", "./videos/mb-nov.mp4", "./videos/mb-ou.mp4"];
 const CACHE = "mf-" + VERSION;
 
